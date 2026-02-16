@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFlow Creator Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Join the CineFlow Creator Program</h1>
+    </header>
+    <main>
+        <!-- promotional video -->
+          <section id="promo">
+            <h2>Welcome Video</h2>
+            <video controls width="500" poster="" >
+                <source src="media/videoplayback.mp4" type="video/mp4">
+                <source src="media/videoplayback.mp4"type="video/webm">
+                your browser does not suport video tag
+                 </video>
+                 <h3>helpful tips audio guide</h3>
+                 <audio controls >
+                    <source src="media/audio guide.crdownload" type="audio/mpeg">
+                    <source src="media/audio guide.crdownload" type="audio/ogg">
+                    your brower does not sopport audio tag
+                 </audio>
+                 
+            </section>
+            <!-- registration form /-->
+
+        <section id="registration">
+            <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+                <!-- personal information -->
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <!-- full name -->
+                     <label for="full name" id="full name">full name</label>
+                     <input type="text" placeholder="e.g, John doe">
+                     <br>
+                     <br>
+                     <!-- email -->
+                      <label for="email" id="email">email address</label>
+                      <br>
+                      <br>
+                      <input type="email" placeholder="e.g, john@example.com">
+                      <!-- username -->
+                       <label for="username">username</label>
+                       <input type="text" id="username" name="username" placeholder="alphanumeric only" pattern="^[a-zA-Z0-9]+$" title="The Username field must only allow alphanumeric characters (no spaces)">
+                       <br>
+                       <br>
+                       <!-- password -->
+                        <label for="password">password</label>
+                        <input type="password" id="password" name="password" minlength="8" placeholder="minimum 8 characters">
+                        <br>
+                        <br>
+                        <!-- date of birth (18+ required)-->
+                         <label for="date of birth">date of birth</label>
+                         <input type="date" id="date of birth" name="date of birth" max="2008-12-31">
+                         <br>
+                         <br>
+                         <!-- profile pictures -->
+                          <label for="profile picture"> Profile Picture (accept only .jpg and .png).</label>
+                          <input type="file" id="Profile picture" name="profile picture" accept=".jpg,  .png">
+                          <br>
+                          <br>
+
+                    </fieldset>
+                    <!-- chanel details -->
+
+                <fieldset>
+                    <legend>Channel Details</legend>
+                    <!-- expected weekly upload volume -->
+                     <label for="volumeupload">expected volume upload(0-10 videos)</label>
+                     <input type="range" id="upload volume" name="upload volume" min="0" max="10" value="0">
+                     <br>
+                     <br>
+                     <!-- content genres -->
+                      <h5>content genres</h5>
+                      <input type="checkbox" id="tech" name="genres" value="tech">
+                      <label for="tech">tech</label>
+                      <input type="checkbox" id="lifestyle" name="genres" value="lifestyle">
+                      <label for="lifestyle">lifestyle</label>
+                      <input type="checkbox" id="gaming" name="genres" value="gaming">
+                      <label for="gaming">gaming</label>
+
+                    </fieldset> 
+                    <!-- form actions -->
+                      <div class="form-actions">
+                        <br>
+                    <button type="submit">Register Account</button>
+                    <br><br>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    
+</body>
+</html>
